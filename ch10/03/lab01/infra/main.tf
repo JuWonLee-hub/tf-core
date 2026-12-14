@@ -14,4 +14,4 @@ resource "aws_internet_gateway" "this" {
   tags = {
     Name = "${local.namespace}-igw"
   }
-}
+}# Trigger 10.03 lab01 deploy
