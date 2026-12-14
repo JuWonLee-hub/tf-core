@@ -3,7 +3,7 @@ locals {
   project   = "lab01"
   namespace = "${local.org}-${local.project}"
 
-  github_repo = "{OWNER/REPO}"
+  github_repo = "JuWonLee-hub/tf-core"
 
   iamrole = {
     name       = "gha"
