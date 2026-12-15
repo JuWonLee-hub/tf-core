@@ -1,0 +1,25 @@
+repos:
+  - repo: https://github.com/antonbabenko/pre-commit-terraform
+    rev: v1.105.0
+    hooks:
+      - id: terraform_fmt
+        name: "10.03.lab02 Terraform Format"
+        files: ^ch10/03/lab02/infra/.*\.tf$
+
+      - id: terraform_validate
+        name: "10.03.lab02 Terraform Validate"
+        args:
+          - --hook-config=--retry-once-with-cleanup=true
+        files: ^ch10/03/lab02/infra/.*\.tf$
+
+      - id: terraform_tflint
+        name: "10.03.lab02 Terraform TFLint"
+        args:
+          - --args=--recursive
+        files: ^ch10/03/lab02/infra/.*\.tf$
+
+      - id: terraform_tfsec
+        name: "10.03.lab02 Terraform tfsec"
+        args:
+          - --args=--soft-fail
+        files: ^ch10/03/lab02/infra/.*\.tf$
