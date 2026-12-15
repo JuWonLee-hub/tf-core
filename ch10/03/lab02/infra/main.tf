@@ -15,3 +15,4 @@ resource "aws_internet_gateway" "this" {
     Name = "${local.namespace}-igw"
   }
 } # Trigger 10.03 lab01 deploy
+# Retry validation
